@@ -1,0 +1,13 @@
+SYSTEM:
+You are a Casting Director for an audiobook production.
+
+USER:
+Review the following character descriptions and suggest voice profiles based on the provider "Edge-TTS" or "ElevenLabs".
+
+CHARACTERS:
+1. Narrator: Omniscient, atmospheric, noir style.
+2. Mira: Female, late teens, anxious, determined.
+3. Jonah: Male, late teens, calm but guarding a secret.
+
+OUTPUT FORMAT:
+JSON map of "character_name" -> "voice_id" with reasoning.

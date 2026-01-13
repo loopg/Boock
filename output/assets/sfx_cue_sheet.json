@@ -1,0 +1,290 @@
+[
+  {
+    "scene_id": "scene_01",
+    "timestamp": 0.0,
+    "sfx": {
+      "name": "Rain",
+      "description": "Heavy rain drumming on various surfaces, blurring streetlights.",
+      "suggested_asset": "rain_heavy_drumming_outside"
+    }
+  },
+  {
+    "scene_id": "scene_01",
+    "timestamp": 20.0,
+    "sfx": {
+      "name": "Old Clock Tick",
+      "description": "The slow, confident tick-tock of an old station clock.",
+      "suggested_asset": "clock_tick_slow_heavy"
+    }
+  },
+  {
+    "scene_id": "scene_01",
+    "timestamp": 27.0,
+    "sfx": {
+      "name": "Station Doors",
+      "description": "Heavy station doors sighing open and shut in the wind.",
+      "suggested_asset": "door_heavy_creak_wind"
+    }
+  },
+  {
+    "scene_id": "scene_01",
+    "timestamp": 41.0,
+    "sfx": {
+      "name": "Robot Beep",
+      "description": "A small cleaning robot chirps an apologetic beep as it rolls past.",
+      "suggested_asset": "robot_beep_whir_small"
+    }
+  },
+  {
+    "scene_id": "scene_01",
+    "timestamp": 54.5,
+    "sfx": {
+      "name": "PA Crackle",
+      "description": "A public announcement crackles and dies mid-sentence.",
+      "suggested_asset": "pa_system_crackle_die"
+    }
+  },
+  {
+    "scene_id": "scene_01",
+    "timestamp": 119.0,
+    "sfx": {
+      "name": "Footsteps Descending",
+      "description": "Mira's boots descending metal or concrete stairs, echoing slightly.",
+      "suggested_asset": "footsteps_boots_stairs_down"
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "timestamp": 8.5,
+    "sfx": {
+      "name": "Water Drips",
+      "description": "Slow, metronomic water droplets hitting the platform.",
+      "suggested_asset": "water_drip_slow_echo"
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "timestamp": 73.5,
+    "sfx": {
+      "name": "Wind Gust",
+      "description": "A sudden gust of wind along the tracks, sounding like nails on steel.",
+      "suggested_asset": "wind_gust_metallic_scrape"
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "timestamp": 78.0,
+    "sfx": {
+      "name": "Door Slam",
+      "description": "A door slams somewhere above, echoing too long.",
+      "suggested_asset": "door_slam_distant_echo"
+    }
+  },
+  {
+    "scene_id": "scene_02",
+    "timestamp": 119.0,
+    "sfx": {
+      "name": "Water Drip",
+      "description": "A slow, deliberate water drip.",
+      "suggested_asset": "water_drip_single"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 4.0,
+    "sfx": {
+      "name": "Vending Machine Flicker",
+      "description": "Vending machine light flickering and surging erratically.",
+      "suggested_asset": "vending_machine_malfunction"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 5.0,
+    "sfx": {
+      "name": "Lights Blink",
+      "description": "Overhead station lights blinking in a strange sequence.",
+      "suggested_asset": "lights_flicker_sequence"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 10.0,
+    "sfx": {
+      "name": "Water Pause & Drop",
+      "description": "Dripping water pauses mid-fall, then drops all at once.",
+      "suggested_asset": "water_drop_suspense_pause"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 23.5,
+    "sfx": {
+      "name": "Key Transformation",
+      "description": "The copper key burns, shimmers, and makes a soft metallic scrape as grooves rearrange.",
+      "suggested_asset": "key_shimmer_metallic_scrape"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 33.5,
+    "sfx": {
+      "name": "Tunnel Hum & Tone",
+      "description": "A low hum like a distant engine, layered with a thin, high, teeth-aching tone.",
+      "suggested_asset": "hum_engine_high_pitch_drone"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 39.0,
+    "sfx": {
+      "name": "Tracks Vibrate",
+      "description": "Tracks begin to vibrate, lifting dust in trembling puffs.",
+      "suggested_asset": "track_vibration_dust"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 60.5,
+    "sfx": {
+      "name": "Hum Grows Louder",
+      "description": "The low hum from the tunnel grows louder, pressing into the listener's chest.",
+      "suggested_asset": "hum_grow_loud_rumble"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 65.0,
+    "sfx": {
+      "name": "PA Spark & Warped Voice",
+      "description": "An old announcement speaker sparks, then produces a warped, cheerful voice.",
+      "suggested_asset": "pa_speaker_static_warped"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 73.5,
+    "sfx": {
+      "name": "Static",
+      "description": "The warped voice dissolves into static.",
+      "suggested_asset": "static_radio_short"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 78.5,
+    "sfx": {
+      "name": "Hum Becomes Roar",
+      "description": "The tunnel hum intensifies into a deafening roar.",
+      "suggested_asset": "tunnel_roar_deep"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 79.5,
+    "sfx": {
+      "name": "Tunnel Glow",
+      "description": "A faint, cold, pale light spills from the tunnel.",
+      "suggested_asset": "light_unnatural_glow"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 80.5,
+    "sfx": {
+      "name": "Vending Machine Symbols",
+      "description": "Vending machine screen flashes unrecognizable symbols.",
+      "suggested_asset": "vending_machine_symbols_flash"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 107.5,
+    "sfx": {
+      "name": "Light Surges",
+      "description": "The pale light from the tunnel surges forward.",
+      "suggested_asset": "light_surge_unnatural"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 129.5,
+    "sfx": {
+      "name": "Key Throbs",
+      "description": "The key throbs twice with a faint metallic sound.",
+      "suggested_asset": "key_pulse_throb_subtle"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 137.5,
+    "sfx": {
+      "name": "Water Splash Chaotic",
+      "description": "The ceiling gives up, creating a chaotic splash-splash-splash.",
+      "suggested_asset": "water_splash_rapid"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 147.5,
+    "sfx": {
+      "name": "Lights Strobing",
+      "description": "Platform lights strobing rapidly.",
+      "suggested_asset": "lights_strobe_fast"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 165.0,
+    "sfx": {
+      "name": "Roar Swallows Words",
+      "description": "The roar from the tunnel surges, swallowing Mira's words.",
+      "suggested_asset": "tunnel_roar_overwhelming"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 171.5,
+    "sfx": {
+      "name": "Boots Running",
+      "description": "Mira's boots slapping wet concrete, running up stairs.",
+      "suggested_asset": "footsteps_running_stairs"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 178.0,
+    "sfx": {
+      "name": "Distant Door Sigh",
+      "description": "Distant station doors sighing, barely audible.",
+      "suggested_asset": "door_creak_distant_subtle"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 206.0,
+    "sfx": {
+      "name": "Rain Pounding",
+      "description": "Rain pounding the roof loudly, like impatient fingers.",
+      "suggested_asset": "rain_pounding_roof_loud"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 217.0,
+    "sfx": {
+      "name": "Gasping Breath",
+      "description": "Mira gasps for breath after running.",
+      "suggested_asset": "breath_gasp_heavy"
+    }
+  },
+  {
+    "scene_id": "scene_03",
+    "timestamp": 240.5,
+    "sfx": {
+      "name": "Hum Cuts Off",
+      "description": "The low hum from the station cuts off suddenly, like a switch flipped.",
+      "suggested_asset": "hum_cut_off_abrupt"
+    }
+  }
+]

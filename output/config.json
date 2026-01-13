@@ -1,0 +1,50 @@
+{
+  "llm_provider": "google",
+  "llm_model": "gemini-2.5-flash",
+  "api_key_env_var": "GOOGLE_API_KEY",
+  "alternative_providers": {
+    "openai": {
+      "model": "gpt-4o-mini",
+      "api_key_env_var": "OPENAI_API_KEY"
+    },
+    "anthropic": {
+      "model": "claude-3-5-sonnet-20241022",
+      "api_key_env_var": "ANTHROPIC_API_KEY"
+    },
+    "google": {
+      "model": "gemini-2.5-flash",
+      "api_key_env_var": "GOOGLE_API_KEY"
+    }
+  },
+  "script_generation": {
+    "target_duration_seconds": 300,
+    "max_scenes": 3,
+    "temperature": 0.7
+  },
+  "audio_quality": {
+    "sample_rate": 48000,
+    "mp3_bitrate": "320k",
+    "wav_bit_depth": 16,
+    "export_formats": [
+      "mp3",
+      "wav"
+    ]
+  },
+  "mixing": {
+    "background_ducking_db": -12,
+    "dialogue_ducking_db": -6,
+    "crossfade_duration_ms": 500,
+    "normalize_loudness": true,
+    "target_lufs": -16
+  },
+  "sfx": {
+    "default_duration_ms": 2000,
+    "loop_duration_ms": 5000,
+    "volume_relative_to_dialogue": -8
+  },
+  "voice_mapping": {
+    "spk_narrator": "en-US-GuyNeural",
+    "spk_mira": "en-US-JennyNeural",
+    "spk_jonah": "en-US-DavisNeural"
+  }
+}

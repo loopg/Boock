@@ -1,0 +1,23 @@
+SYSTEM:
+You are a JSON generator. Output VALID JSON only.
+No markdown. No commentary. No extra keys. No trailing commas.
+Use double quotes for all strings.
+
+USER:
+Convert the chapter text into an audiobook-ready script with speaker attribution, emotions, and SFX/BGM cues.
+
+HARD REQUIREMENTS:
+1) Output MUST be a single JSON object that validates the schema below.
+2) Output MUST start with "{" and end with "}".
+3) No extra text outside JSON. No code fences.
+4) Do NOT include keys not in the schema.
+5) Timestamps must be non-decreasing within a scene.
+
+(Schema Omitted for Brevity - See original prompt)
+
+CONTENT INPUTS:
+- title: "The Copper Key"
+- chapter_id: "chapter_03"
+- target_duration_seconds: 180
+- chapter_text:
+(Text of Chapter 3)

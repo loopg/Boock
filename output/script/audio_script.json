@@ -1,0 +1,2268 @@
+{
+  "meta": {
+    "title": "The Copper Key",
+    "chapter_id": "chapter_03",
+    "language": "en",
+    "target_duration_seconds": 300
+  },
+  "cast": [
+    {
+      "speaker_id": "spk_narrator",
+      "name": "Narrator",
+      "type": "narrator",
+      "voice_profile": {
+        "age": "adult",
+        "gender_presentation": "ambiguous",
+        "tone": "calm, descriptive, shifting to suspenseful",
+        "pace": "medium",
+        "accent": "",
+        "notes": ""
+      }
+    },
+    {
+      "speaker_id": "spk_mira",
+      "name": "Mira",
+      "type": "character",
+      "voice_profile": {
+        "age": "adult",
+        "gender_presentation": "female",
+        "tone": "determined, then anxious and fearful, with moments of anger",
+        "pace": "medium",
+        "accent": "",
+        "notes": ""
+      }
+    },
+    {
+      "speaker_id": "spk_jonah",
+      "name": "Jonah",
+      "type": "character",
+      "voice_profile": {
+        "age": "adult",
+        "gender_presentation": "male",
+        "tone": "serious, confident, becoming urgent and fearful",
+        "pace": "medium",
+        "accent": "",
+        "notes": ""
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "setting": "A deserted, rain-swept train station forecourt and entrance hall at night.",
+      "ambience": {
+        "description": "Heavy rain and distant city sounds, giving way to the stale, metallic quiet of an old station.",
+        "bgm_style": "eerie, melancholic, building slight tension",
+        "loop": true
+      },
+      "timeline": [
+        {
+          "t": 0.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Rain",
+            "description": "Heavy rain drumming on various surfaces, blurring streetlights.",
+            "suggested_asset": "rain_heavy_drumming_outside"
+          }
+        },
+        {
+          "t": 3.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The rain started as a polite tapping, then turned into a steady drumming that made the streetlights blur.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 9.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira pulled her hood tighter and checked the time on the cracked screen of her phone. 11:47 p.m.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 14.2,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Platform Nine would be empty at this hour—empty enough, she told herself, for a quick mistake and a quick exit.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 20.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Old Clock Tick",
+            "description": "The slow, confident tick-tock of an old station clock.",
+            "suggested_asset": "clock_tick_slow_heavy"
+          }
+        },
+        {
+          "t": 21.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Across the station forecourt, an old clock ticked with the confidence of something that had never met a deadline.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 27.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Station Doors",
+            "description": "Heavy station doors sighing open and shut in the wind.",
+            "suggested_asset": "door_heavy_creak_wind"
+          }
+        },
+        {
+          "t": 28.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Beneath it, the entrance doors sighed open and shut as the wind pushed them like tired lungs.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 34.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira stepped inside. Warmth, stale and metallic, wrapped around her. The station smelled of wet concrete and coffee that had been burned twice.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 41.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Robot Beep",
+            "description": "A small cleaning robot chirps an apologetic beep as it rolls past.",
+            "suggested_asset": "robot_beep_whir_small"
+          }
+        },
+        {
+          "t": 42.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "A cleaning robot—more scuffed than helpful—rolled past her ankle and chirped an apologetic beep as if it recognized her from another bad decision.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 49.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She followed the signs past shuttered kiosks and benches that looked like they had swallowed a century of secrets.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 54.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "PA Crackle",
+            "description": "A public announcement crackles and dies mid-sentence.",
+            "suggested_asset": "pa_system_crackle_die"
+          }
+        },
+        {
+          "t": 55.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Somewhere deeper, a public announcement crackled and died mid-sentence.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 61.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Platform Nine sat at the far end, unmarked. Not hidden, exactly—just ignored.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 66.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The overhead lights above it flickered with a stubborn rhythm, like they were trying to remember what 'bright' meant.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 73.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira hesitated at the stairs down. She hadn’t told anyone she was coming. She hadn’t told anyone about the letter, either.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 79.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The one that appeared in her mailbox with no stamp, no return address, just a single line written in clean, slanted ink:",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 85.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "BRING THE KEY. COME ALONE.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "slow",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 90.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She wasn’t sure which part was worse. That someone knew about the key, or that they believed she would obey.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 97.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Her hand tightened around the object in her pocket. It wasn’t large—just a key made of copper, warm even in the cold rain, with grooves that didn’t match any lock she’d ever seen.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 106.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She’d found it three weeks ago tucked inside an old library book. Since then, odd things happened when she touched it.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 112.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Streetlights blinked. Old radios woke up. Once, the elevator in her building stopped between floors and played a song from fifty years ago.",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 119.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Footsteps Descending",
+            "description": "Mira's boots descending metal or concrete stairs, echoing slightly.",
+            "suggested_asset": "footsteps_boots_stairs_down"
+          }
+        },
+        {
+          "t": 120.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira descended the steps.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "setting": "A desolate, dimly lit Platform Nine, late at night, under a leaking ceiling.",
+      "ambience": {
+        "description": "Intentional quiet, punctuated by slow water drips, with an underlying sense of unease and mystery.",
+        "bgm_style": "suspenseful, mysterious, building tension slowly",
+        "loop": true
+      },
+      "timeline": [
+        {
+          "t": 0.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The platform was quieter than quiet. The kind of quiet that felt intentional.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 5.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "At the edge of the tracks, a single bench sat under a leaking ceiling tile.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 8.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Water Drips",
+            "description": "Slow, metronomic water droplets hitting the platform.",
+            "suggested_asset": "water_drip_slow_echo"
+          }
+        },
+        {
+          "t": 9.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Water fell in slow droplets, each one loud as a metronome.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 14.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "A vending machine at the far wall glowed with dead-eyed patience, offering snacks that looked older than the station itself.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 20.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "And then she saw him.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 23.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "A young man, maybe her age, was sitting on the bench with his hands folded neatly in his lap.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 28.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "His hair was dark and damp at the ends, as if he’d come in from the rain and never bothered to dry.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 32.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "He looked up as Mira approached, and his eyes flashed with recognition that made her stomach drop.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 37.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "You’re late.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 39.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira stopped a safe distance away.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 41.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Do I know you?",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 43.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "He blinked, surprised—then covered it quickly, like someone shutting a door.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 46.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Not yet.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 49.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The answer was wrong in a way that made the air feel thinner.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 52.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "You wrote the letter.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 54.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "I did.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 56.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "The last train doesn’t come down here. That’s why it’s safe.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 59.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Safe from who?",
+          "emotion": "suspicious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 61.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "He hesitated, and for a moment his confident posture slipped.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 64.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "From the people who think the key belongs to them.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 67.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "That’s comforting.",
+          "emotion": "sarcastic",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 69.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "I’m not trying to scare you.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 200
+          }
+        },
+        {
+          "t": 71.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "I’m trying to keep you alive.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 73.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Wind Gust",
+            "description": "A sudden gust of wind along the tracks, sounding like nails on steel.",
+            "suggested_asset": "wind_gust_metallic_scrape"
+          }
+        },
+        {
+          "t": 74.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "A gust of wind ran along the tracks like a hand dragging nails over steel. Mira flinched.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 78.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Door Slam",
+            "description": "A door slams somewhere above, echoing too long.",
+            "suggested_asset": "door_slam_distant_echo"
+          }
+        },
+        {
+          "t": 79.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Somewhere above, a door slammed. The sound echoed too long.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 83.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The young man stood. He was taller than Mira expected, and when he moved, it was with the careful precision of someone who had practiced being calm.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 90.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "My name is Jonah.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 92.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Why me?",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 94.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Jonah took a step, then stopped himself as if remembering an invisible boundary.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 97.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Because the key chose you.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 100.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "That’s not—",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 101.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira started, but the word caught. She could feel it now: the copper warmth, pulsing faintly, almost like a heartbeat.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 107.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "You’ve felt it.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 109.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Sometimes. It... reacts.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 112.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "It’s waking up.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 200
+          }
+        },
+        {
+          "t": 114.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "He glanced at the shadows beyond the vending machine, then back to her.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 117.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "And when it wakes up, it calls.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 119.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Water Drip",
+            "description": "A slow, deliberate water drip.",
+            "suggested_asset": "water_drip_single"
+          }
+        },
+        {
+          "t": 120.0,
+          "event_type": "pause",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          },
+          "sfx": {
+            "name": "",
+            "description": "",
+            "suggested_asset": ""
+          }
+        },
+        {
+          "t": 121.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Calls who?",
+          "emotion": "anxious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 123.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Jonah’s eyes flicked upward again, like he expected the ceiling to answer.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 126.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Anyone who’s listening.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 129.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira pulled her hand from her pocket and held up the key. Under the flickering lights, the copper surface looked almost alive.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 135.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Good. You brought it.",
+          "emotion": "relieved",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 137.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Don’t get excited.",
+          "emotion": "angry",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 200
+          }
+        },
+        {
+          "t": 138.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "I brought it because I want to know what’s happening. And because your letter sounded like a threat.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 143.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "It wasn’t.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 200
+          }
+        },
+        {
+          "t": 145.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "But if you hadn’t come, it might have become one.",
+          "emotion": "angry",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 148.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "So talk.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 150.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Jonah opened his mouth—and then froze.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "setting": "A rapidly destabilizing Platform Nine, with strange lights and sounds emanating from the tunnel.",
+      "ambience": {
+        "description": "An intense, disorienting soundscape with a growing sense of panic and imminent danger.",
+        "bgm_style": "chaotic, terrifying, high-tension",
+        "loop": false
+      },
+      "timeline": [
+        {
+          "t": 0.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira saw it too: the vending machine’s glow flickered, dimmed, then surged.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 4.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Vending Machine Flicker",
+            "description": "Vending machine light flickering and surging erratically.",
+            "suggested_asset": "vending_machine_malfunction"
+          }
+        },
+        {
+          "t": 5.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Lights Blink",
+            "description": "Overhead station lights blinking in a strange sequence.",
+            "suggested_asset": "lights_flicker_sequence"
+          }
+        },
+        {
+          "t": 6.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The station lights above the platform blinked in sequence, like a message being tapped out.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 10.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Water Pause & Drop",
+            "description": "Dripping water pauses mid-fall, then drops all at once.",
+            "suggested_asset": "water_drop_suspense_pause"
+          }
+        },
+        {
+          "t": 11.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The dripping water paused mid-fall for a fraction of a second, hanging like a bead of glass, then dropped all at once.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 16.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The air changed. The quiet stopped being empty and started being crowded.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 19.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "They found us.",
+          "emotion": "whispering",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 21.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Who?",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 23.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Key Transformation",
+            "description": "The copper key burns, shimmers, and makes a soft metallic scrape as grooves rearrange.",
+            "suggested_asset": "key_shimmer_metallic_scrape"
+          }
+        },
+        {
+          "t": 24.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "(Gasp)",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 26.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Before Jonah could answer, the key burned hot in Mira’s hand. She gasped and nearly dropped it.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 31.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Then, from the tunnel, a sound rolled toward them.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 33.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Tunnel Hum & Tone",
+            "description": "A low hum like a distant engine, layered with a thin, high, teeth-aching tone.",
+            "suggested_asset": "hum_engine_high_pitch_drone"
+          }
+        },
+        {
+          "t": 34.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "A low hum, like a distant engine, layered with a thin, high tone that made Mira’s teeth ache.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 39.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Tracks Vibrate",
+            "description": "Tracks begin to vibrate, lifting dust in trembling puffs.",
+            "suggested_asset": "track_vibration_dust"
+          }
+        },
+        {
+          "t": 40.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The tracks began to vibrate. Dust lifted from the ground in trembling puffs.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 43.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Listen to me. When I say run, you run. Do you understand?",
+          "emotion": "urgent",
+          "delivery": {
+            "pace": "fast",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 47.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "You don’t get to—",
+          "emotion": "angry",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 49.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Mira.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 51.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "How do you know—",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 52.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "No time. They use sound first. It disorients you.",
+          "emotion": "urgent",
+          "delivery": {
+            "pace": "fast",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 56.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Don’t look into the dark. If you see the light, close your eyes.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "fast",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 59.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Light?",
+          "emotion": "confused",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 60.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Hum Grows Louder",
+            "description": "The low hum from the tunnel grows louder, pressing into the listener's chest.",
+            "suggested_asset": "hum_grow_loud_rumble"
+          }
+        },
+        {
+          "t": 61.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira echoed, but the hum grew louder, pressing into her chest.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 65.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "PA Spark & Warped Voice",
+            "description": "An old announcement speaker sparks, then produces a warped, cheerful voice.",
+            "suggested_asset": "pa_speaker_static_warped"
+          }
+        },
+        {
+          "t": 66.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Somewhere above them, an old announcement speaker sparked back to life.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 69.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "It crackled, then produced a warped, cheerful voice:",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 71.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "“Now arriving… now arriving…”",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "slow",
+            "volume": "loud",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 73.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Static",
+            "description": "The warped voice dissolves into static.",
+            "suggested_asset": "static_radio_short"
+          }
+        },
+        {
+          "t": 74.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Is that the train?",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 76.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "It’s bait.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 78.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Hum Becomes Roar",
+            "description": "The tunnel hum intensifies into a deafening roar.",
+            "suggested_asset": "tunnel_roar_deep"
+          }
+        },
+        {
+          "t": 79.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Tunnel Glow",
+            "description": "A faint, cold, pale light spills from the tunnel.",
+            "suggested_asset": "light_unnatural_glow"
+          }
+        },
+        {
+          "t": 80.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Vending Machine Symbols",
+            "description": "Vending machine screen flashes unrecognizable symbols.",
+            "suggested_asset": "vending_machine_symbols_flash"
+          }
+        },
+        {
+          "t": 81.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The hum became a roar. The tunnel spilled a faint glow, pale and cold, like moonlight in a freezer.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 87.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The vending machine’s screen flashed symbols Mira didn’t recognize—circles and lines that felt strangely familiar.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 91.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira squeezed the key. It pulsed. Warm. Then warmer.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 95.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "The key opens doors that aren’t supposed to exist.",
+          "emotion": "urgent",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 99.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Tonight it wants to open one. You can either control it, or it will control you.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 103.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "I don’t know how.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 105.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "You will. But not here.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 107.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Light Surges",
+            "description": "The pale light from the tunnel surges forward.",
+            "suggested_asset": "light_surge_unnatural"
+          }
+        },
+        {
+          "t": 108.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The pale light surged forward. Mira’s vision began to swim, as if the air itself had turned to water.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 114.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She felt the urge to stare into the tunnel, to step toward it, to follow the sound like a lullaby.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 118.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Mira. Close your eyes. Now.",
+          "emotion": "urgent",
+          "delivery": {
+            "pace": "fast",
+            "volume": "loud",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 120.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira hesitated—then snapped her eyes shut.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 123.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Behind her eyelids, the hum turned into voices. Not words—feelings. Curiosity. Hunger. A promise of answers.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 129.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Key Throbs",
+            "description": "The key throbs twice with a faint metallic sound.",
+            "suggested_asset": "key_pulse_throb_subtle"
+          }
+        },
+        {
+          "t": 130.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The key throbbed once, twice.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 132.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Jonah pulled her backward, and Mira stumbled. Her shoulder hit the bench. Water splashed.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 137.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Water Splash Chaotic",
+            "description": "The ceiling gives up, creating a chaotic splash-splash-splash.",
+            "suggested_asset": "water_splash_rapid"
+          }
+        },
+        {
+          "t": 138.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The drip-drip-drip became a chaotic splash-splash-splash as if the ceiling had finally given up.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 142.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Run!",
+          "emotion": "loud",
+          "delivery": {
+            "pace": "fast",
+            "volume": "loud",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 144.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira’s eyes flew open. The platform lights were strobing.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 147.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Lights Strobing",
+            "description": "Platform lights strobing rapidly.",
+            "suggested_asset": "lights_strobe_fast"
+          }
+        },
+        {
+          "t": 148.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The tunnel was glowing brighter, spilling a shape that was not a train but wanted to be one.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 153.0,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "Take it!",
+          "emotion": "urgent",
+          "delivery": {
+            "pace": "fast",
+            "volume": "loud",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 155.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "What—",
+          "emotion": "confused",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 156.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "No questions! Go up the stairs. Don’t stop. Don’t look back.",
+          "emotion": "terrified",
+          "delivery": {
+            "pace": "fast",
+            "volume": "loud",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 160.5,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "Come with me!",
+          "emotion": "angry",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 162.5,
+          "event_type": "line",
+          "speaker_id": "spk_jonah",
+          "text": "I’ll slow you down.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 164.0,
+          "event_type": "line",
+          "speaker_id": "spk_mira",
+          "text": "That’s—",
+          "emotion": "angry",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 100
+          }
+        },
+        {
+          "t": 165.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Roar Swallows Words",
+            "description": "The roar from the tunnel surges, swallowing Mira's words.",
+            "suggested_asset": "tunnel_roar_overwhelming"
+          }
+        },
+        {
+          "t": 166.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira began, anger flaring, but the roar from the tunnel swallowed her words.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 169.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She turned and ran.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 171.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Boots Running",
+            "description": "Mira's boots slapping wet concrete, running up stairs.",
+            "suggested_asset": "footsteps_running_stairs"
+          }
+        },
+        {
+          "t": 172.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Her boots slapped wet concrete. The stairs seemed longer than they had on the way down.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 178.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Distant Door Sigh",
+            "description": "Distant station doors sighing, barely audible.",
+            "suggested_asset": "door_creak_distant_subtle"
+          }
+        },
+        {
+          "t": 179.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Above, the station doors sighed again, and the normal world felt impossibly far away.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 183.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Halfway up, Mira risked a glance over her shoulder.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 500
+          }
+        },
+        {
+          "t": 186.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Jonah stood at the platform’s edge, facing the tunnel. The cold light wrapped around him like fog.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 192.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "He lifted his hand as if he was holding something invisible, steadying it.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 196.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Then he looked directly at Mira, and even from that distance she saw it: an apology, sharp as glass.",
+          "emotion": "sad",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 202.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira’s chest tightened. She turned away and sprinted the last steps.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 206.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Rain Pounding",
+            "description": "Rain pounding the roof loudly, like impatient fingers.",
+            "suggested_asset": "rain_pounding_roof_loud"
+          }
+        },
+        {
+          "t": 207.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "At the top, the station hallway stretched empty, lights buzzing. The rain was louder here, pounding the roof.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 300
+          }
+        },
+        {
+          "t": 213.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira didn’t stop until she burst through the entrance doors into the night air.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 217.0,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Gasping Breath",
+            "description": "Mira gasps for breath after running.",
+            "suggested_asset": "breath_gasp_heavy"
+          }
+        },
+        {
+          "t": 218.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "She stumbled into the rain, gasping, the messenger bag heavy against her ribs.",
+          "emotion": "tired",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 222.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The key’s heat faded slowly, like an ember dying. Mira looked down at it, drenched, shaking, heart racing.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 228.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "For the first time, she noticed the tiny engraving along its side—letters she hadn’t seen before.",
+          "emotion": "surprised",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 232.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "It read: PLATFORM NINE, DOOR ONE.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "slow",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 237.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira stared at the words until they blurred with the rain.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 240.5,
+          "event_type": "sfx",
+          "speaker_id": "",
+          "text": "",
+          "emotion": "",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 0
+          },
+          "sfx": {
+            "name": "Hum Cuts Off",
+            "description": "The low hum from the station cuts off suddenly, like a switch flipped.",
+            "suggested_asset": "hum_cut_off_abrupt"
+          }
+        },
+        {
+          "t": 241.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Somewhere behind her, deep in the station, the hum cut off suddenly—like a switch flipped.",
+          "emotion": "neutral",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 700
+          }
+        },
+        {
+          "t": 246.0,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "The silence that followed felt worse than the noise.",
+          "emotion": "fearful",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        },
+        {
+          "t": 250.5,
+          "event_type": "line",
+          "speaker_id": "spk_narrator",
+          "text": "Mira tightened her grip on the key and the bag and stepped into the streetlights, knowing she had just crossed into a story that wouldn’t let her go.",
+          "emotion": "serious",
+          "delivery": {
+            "pace": "medium",
+            "volume": "normal",
+            "pause_after_ms": 1000
+          }
+        }
+      ]
+    }
+  ],
+  "rendering_notes": {
+    "mixing_guidance": [
+      "Ensure SFX levels dynamically support the narrative, especially the rising tension in Scene 3.",
+      "The 'tunnel hum' should evolve from subtle to overwhelming, then cut abruptly for maximum impact.",
+      "Character dialogue should remain clear even amidst loud SFX, perhaps with slight ducking of background elements.",
+      "The narrator's voice should maintain a consistent tone, but adapt emotional pacing to match the scene's intensity.",
+      "Ambiance loops should be seamless and subtly present throughout their respective scenes."
+    ],
+    "provider_assumptions": [
+      "Voice talents will be able to convey the specified emotions and delivery paces accurately.",
+      "SFX assets for specific descriptions (e.g., 'key_shimmer_metallic_scrape') will be sourced or designed to match.",
+      "Background music will blend with ambience and SFX, not overpower them.",
+      "Dynamic range compression will be applied to ensure clear dialogue and impactful sound events."
+    ]
+  }
+}

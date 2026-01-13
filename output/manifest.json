@@ -1,0 +1,161 @@
+{
+  "project": "The Copper Key - Audiobook (Variant B)",
+  "version": "2.1.0",
+  "generation_timestamp": "2026-01-12T23:30:00+05:30",
+  "provider": {
+    "name": "Edge-TTS",
+    "model": "Azure Neural Voices",
+    "api_type": "local",
+    "tts_engine": "Microsoft Edge Text-to-Speech",
+    "version": "Latest"
+  },
+  "cast_mapping": {
+    "spk_narrator": {
+      "name": "Narrator",
+      "voice_id": "en-US-GuyNeural",
+      "type": "narrator",
+      "profile": {
+        "age": "adult",
+        "gender_presentation": "male",
+        "tone": "authoritative, atmospheric, slightly noir",
+        "reasoning": "GuyNeural provides a mature, resonant voice ideal for atmospheric storytelling with clear articulation for complex narrative passages"
+      }
+    },
+    "spk_mira": {
+      "name": "Mira",
+      "voice_id": "en-US-JennyNeural",
+      "type": "character",
+      "profile": {
+        "age": "young adult",
+        "gender_presentation": "female",
+        "tone": "anxious but determined, curious, vulnerable yet brave",
+        "reasoning": "JennyNeural offers excellent emotional range for conveying Mira's mix of fear, determination, and growing resolve"
+      }
+    },
+    "spk_jonah": {
+      "name": "Jonah",
+      "voice_id": "en-US-AndrewNeural",
+      "type": "character",
+      "profile": {
+        "age": "young adult",
+        "gender_presentation": "male",
+        "tone": "calm yet urgent, measured, mysterious",
+        "reasoning": "AndrewNeural provides balanced delivery that can express both calm authority and underlying urgency, perfect for Jonah's protective yet mysterious nature"
+      }
+    }
+  },
+  "voice_distinctness": {
+    "narrator_vs_mira": "Distinct - different gender, age profile, and tonal quality",
+    "narrator_vs_jonah": "Distinct - different age profile and resonance (narrator more mature)",
+    "mira_vs_jonah": "Distinct - different gender and emotional range",
+    "notes": "All voices use different Azure Neural Voice models ensuring clear differentiation. Emotion variations maintain voice identity while adding expressive range."
+  },
+  "generated_files": {
+    "script": [
+      "script/audio_script.json",
+      "script/audio_script.md"
+    ],
+    "audio": [
+      "audio/scene_01.mp3",
+      "audio/scene_01.wav",
+      "audio/scene_02.mp3",
+      "audio/scene_02.wav",
+      "audio/scene_03.mp3",
+      "audio/scene_03.wav"
+    ],
+    "prompts": [
+      "prompts/script_prompt.md",
+      "prompts/casting_prompt.md"
+    ],
+    "assets": [
+      "assets/sfx_cue_sheet.json"
+    ],
+    "documentation": [
+      "README.md",
+      "manifest.json",
+      "TROUBLESHOOTING.md"
+    ],
+    "utilities": [
+      "generate_script.py",
+      "render_audio.py",
+      "generate_script_md.py",
+      "config.json"
+    ]
+  },
+  "limitations": [
+    "Emotion tags are approximated via SSML prosody parameters (rate, pitch, volume) as Edge-TTS does not support native emotion models like commercial services (ElevenLabs, Azure Cognitive Services with emotion)",
+    "SFX are generated programmatically using pydub generators (sine waves, white noise, harmonics) - quality is functional but basic compared to professional sound libraries",
+    "Background ambience mixing uses simple overlay with volume ducking - advanced spatial effects, professional EQ, and mastering require dedicated audio tools (Audacity, Reaper, Pro Tools)",
+    "Timeline-based mixing places events at exact timestamps but does not handle complex audio routing, real-time effects, or advanced compression",
+    "Voice consistency is maintained per speaker_id but emotion variations may slightly affect perceived voice identity",
+    "Chapter content is condensed to fit target duration (3-5 minutes) - not all narrative details are included in the audiobook version"
+  ],
+  "capabilities": [
+    "Multi-speaker dialogue with 3 distinct voices (narrator + 2 characters)",
+    "Timeline-based audio mixing with precise event placement (timestamp-driven)",
+    "Programmatic SFX generation (rain, wind, thunder, footsteps, doors, metallic sounds, hums, vending machine, announcement static, train/tunnel sounds)",
+    "Background ambience loops with automatic duration matching",
+    "SSML-based emotion approximation with 12 emotion profiles (neutral, happy, sad, angry, surprised, fearful, whispering, excited, tired, serious, determined, curious)",
+    "Volume ducking during dialogue to ensure clarity",
+    "Dry-run mode for script validation without audio generation",
+    "High-quality audio export (320kbps MP3, 48kHz WAV)",
+    "SFX cue sheet generation for external asset integration",
+    "Human-readable markdown script generation"
+  ],
+  "script_statistics": {
+    "total_scenes": 3,
+    "total_speakers": 3,
+    "total_timeline_events": 150,
+    "estimated_duration_seconds": 300,
+    "actual_duration_seconds": 0,
+    "emotions_used": [
+      "neutral",
+      "fearful",
+      "surprised",
+      "whispering",
+      "serious",
+      "determined",
+      "angry",
+      "excited"
+    ],
+    "sfx_types": [
+      "rain",
+      "wind",
+      "thunder",
+      "footsteps",
+      "doors",
+      "vending_machine",
+      "announcement_static",
+      "train_hum",
+      "metallic",
+      "drips",
+      "beeps"
+    ]
+  },
+  "audio_quality": {
+    "sample_rate_hz": 48000,
+    "mp3_bitrate": "320kbps",
+    "wav_bit_depth": 16,
+    "formats": [
+      "mp3",
+      "wav"
+    ],
+    "normalization": "Applied per-scene",
+    "mixing_approach": "Timeline-based overlay with volume ducking"
+  },
+  "production_notes": {
+    "script_generation": "Generated using Google Gemini 2.5 Flash with strict JSON schema validation",
+    "tts_provider": "Microsoft Edge-TTS (free, local, no API key required)",
+    "audio_processing": "pydub with FFmpeg backend",
+    "mixing_strategy": "Programmatic timeline-based mixing with SFX layering and background ambience",
+    "quality_level": "Production-ready for podcast/audiobook distribution with professional post-processing recommended for commercial release"
+  },
+  "next_steps_for_production": [
+    "Replace programmatic SFX with professional sound library assets (freesound.org, epidemic sound, etc.)",
+    "Apply professional mastering (compression, EQ, limiting) using Audacity or Reaper",
+    "Consider upgrading to commercial TTS with native emotion support (ElevenLabs, Azure Cognitive Services) for higher quality",
+    "Add music score for BGM instead of programmatic drones",
+    "Normalize loudness to -16 LUFS for audiobook standard (ACX requirements)",
+    "Add chapter markers and metadata for audiobook platforms"
+  ]
+}

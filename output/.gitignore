@@ -1,0 +1,27 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build / output
+.output/
+sfx/
+
+# Large media files
+*.mp3
+*.wav
+*.mp4
+*.aac
+*.m4a
+*.flac
+*.ogg
+*.zip
+*.tar.gz

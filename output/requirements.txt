@@ -1,0 +1,20 @@
+# Core dependencies
+edge-tts>=6.1.0
+pydub>=0.25.1
+
+# LLM providers (choose one or more)
+openai>=1.0.0
+anthropic>=0.18.0
+google-generativeai>=0.3.0
+# OR use the new package:
+# google-genai>=0.1.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Optional: Professional TTS (for top-notch quality)
+elevenlabs>=0.2.0
+
+# Optional: Audio processing enhancements
+# numpy>=1.24.0  # For advanced audio filtering
+# scipy>=1.10.0  # For signal processing
