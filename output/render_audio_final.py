@@ -1,20 +1,4 @@
 #!/usr/bin/env python3
-"""
-AUDIOBOOK RENDERER - Production Quality
-========================================
-Unified audio renderer with:
-- Proper emotion/delivery control via Edge-TTS
-- Professional SFX asset loading with smart fallbacks
-- Real audio ducking (background ducks during speech)
-- Smooth timeline sequencing (no gaps)
-- Loudness normalization for audiobook standard
-- Config-driven voice mapping
-
-Usage:
-    python render_audio_final.py              # Render all scenes
-    python render_audio_final.py --dry-run    # Validate only
-    python render_audio_final.py --scene 1    # Render scene 1 only
-"""
 
 import json
 import asyncio
